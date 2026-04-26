@@ -1,0 +1,7 @@
+// Button styles already declared globally with .btn / .btn-primary / .btn-ghost / .btn-danger.
+// This file holds Button-specific layout tweaks only.
+.btn {
+  &.btn-default {
+    // alias for default chip — uses base .btn styles
+  }
+}
